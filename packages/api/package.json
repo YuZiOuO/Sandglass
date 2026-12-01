@@ -22,14 +22,14 @@
   "dependencies": {
     "@oslojs/encoding": "^1.1.0",
     "arctic": "^3.7.0",
-    "hono": "^4.13.19"
+    "hono": "^4.13.23"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261121.1",
-    "oxlint": "~1.94.0",
+    "@cloudflare/workers-types": "^5.20261128.1",
+    "oxlint": "~1.95.0",
     "prettier": "3.10.1",
     "typescript": "~6.0.0",
-    "wrangler": "^4.166.0"
+    "wrangler": "^4.169.0"
   },
   "exports": {
     ".": {
