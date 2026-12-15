@@ -25,11 +25,11 @@
     "hono": "^5.0.1"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261203.1",
-    "oxlint": "~1.96.0",
+    "@cloudflare/workers-types": "^5.20261210.1",
+    "oxlint": "~1.97.0",
     "prettier": "3.10.2",
     "typescript": "~6.0.0",
-    "wrangler": "^4.171.0"
+    "wrangler": "^4.173.1"
   },
   "exports": {
     ".": {
