@@ -10,9 +10,9 @@
   },
   "devDependencies": {
     "husky": "^9.1.7",
-    "lint-staged": "^17.7.0"
+    "lint-staged": "^17.7.1"
   },
   "dependencies": {
-    "hono": "^5.0.3"
+    "hono": "^5.0.5"
   }
 }
